@@ -1,3 +1,5 @@
+![God Changseop PopCat opening and closing his mouth](assets/god-changseop-popcat.gif)
+
 # God Changseop PopCat
 
 The desktop apps open the avatar's mouth when you press a key. The VS Code extension reacts to edits in the active text editor.
