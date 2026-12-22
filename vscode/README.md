@@ -1,8 +1,6 @@
 # Keep God Changseop next to your code.
 
-| Original OFF | Original ON |
-| :---: | :---: |
-| ![Original with mouth closed](media/closed.png) | ![Original with mouth open](media/open.png) |
+![God Changseop PopCat opening and closing his mouth](https://raw.githubusercontent.com/kimjy99/god-changseop-popcat/main/assets/god-changseop-popcat.gif)
 
 The avatar pops as you edit the active text document.
 
