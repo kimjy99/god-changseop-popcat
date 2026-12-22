@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+.DS_Store
+*.o
+*.exe
+*.vsix
+*.zip
+/ShinChangseop-PopCat-Linux-x86_64
+/linux/ShinChangseop-PopCat-Linux-x86_64
+/windows/imports.S
+/windows/layout.ld
+/windows/player.elf
+/windows/*.bin

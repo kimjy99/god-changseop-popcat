@@ -1,0 +1,34 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+body {
+  display: grid;
+  place-items: center;
+  background: var(--vscode-editor-background);
+}
+#avatar {
+  /* Size the visible portrait, rather than the transparent square around it. */
+  width: min(var(--fit-width, 92vw), var(--fit-height, 95.279707vh));
+  aspect-ratio: 1133 / 1094;
+  position: relative;
+}
+img {
+  position: absolute;
+  display: block;
+  max-width: none;
+  max-height: none;
+  /* All frames share the same alpha bounds so the portrait stays in place. */
+  left: -5.560459%;
+  top: -9.689214%;
+  width: 110.679612%;
+  height: 114.625229%;
+  pointer-events: none;
+}
+#open, .popping #closed { visibility: hidden; }
+.popping #open { visibility: visible; }

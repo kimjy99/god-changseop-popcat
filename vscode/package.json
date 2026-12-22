@@ -1,0 +1,85 @@
+{
+  "name": "shinchangseop-popcat",
+  "displayName": "God Changseop PopCat",
+  "description": "A God Changseop avatar that pops as you edit code.",
+  "version": "1.0.0",
+  "publisher": "kimjy99",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "activationEvents": [
+    "onCommand:shinchangseopPopcat.open",
+    "onView:shinchangseopPopcat.panelView",
+    "onCommand:shinchangseopPopcat.openPanel",
+    "onCommand:shinchangseopPopcat.changeExpression"
+  ],
+  "main": "./extension.js",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "shinchangseopPopcat.open",
+        "title": "Show Beside Editor",
+        "category": "God Changseop"
+      },
+      {
+        "command": "shinchangseopPopcat.openPanel",
+        "category": "God Changseop",
+        "title": "Show in Panel"
+      },
+      {
+        "command": "shinchangseopPopcat.changeExpression",
+        "category": "God Changseop",
+        "title": "Change Expression"
+      }
+    ],
+    "viewsContainers": {
+      "panel": [
+        {
+          "id": "shinchangseopPopcat.panel",
+          "title": "God Changseop",
+          "icon": "media/closed.png"
+        }
+      ]
+    },
+    "views": {
+      "shinchangseopPopcat.panel": [
+        {
+          "type": "webview",
+          "id": "shinchangseopPopcat.panelView",
+          "name": "God Changseop",
+          "icon": "media/closed.png"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "God Changseop PopCat",
+      "properties": {
+        "shinchangseopPopcat.avatarSize": {
+          "type": "number",
+          "default": 92,
+          "minimum": 20,
+          "maximum": 100,
+          "scope": "application",
+          "description": "Avatar size as a percentage of the available panel space."
+        }
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kimjy99/god-changseop-popcat.git",
+    "directory": "vscode"
+  }
+}
