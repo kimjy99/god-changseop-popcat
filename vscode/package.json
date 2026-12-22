@@ -2,7 +2,7 @@
   "name": "shinchangseop-popcat",
   "displayName": "God Changseop PopCat",
   "description": "A God Changseop avatar that pops as you edit code.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "kimjy99",
   "engines": {
     "vscode": "^1.75.0"
@@ -81,5 +81,6 @@
     "type": "git",
     "url": "https://github.com/kimjy99/god-changseop-popcat.git",
     "directory": "vscode"
-  }
+  },
+  "icon": "media/god-changseop-popcat-icon.png"
 }
